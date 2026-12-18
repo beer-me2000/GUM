@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GUM</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#222;color:#eee;font:14px system-ui,sans-serif;overflow:hidden}canvas{display:block;width:100vw;height:100vh;image-rendering:pixelated}#panel{position:fixed;top:16px;left:16px;right:16px;max-width:540px;padding:14px 18px;background:#171717dc;line-height:1.6;z-index:2;border:1px solid #777}#panel strong{font-size:16px}#status{margin:6px 0;white-space:pre-wrap}#hint{color:#bbb}button{color:white;background:#333;border:1px solid #777;padding:5px 10px;cursor:pointer}#speed{width:95px;vertical-align:middle}#speedLabel{font-variant-numeric:tabular-nums}
+</style>
+<link rel="icon" href="data:,">
+<link rel="preload" href="./city_geometry.glb.gz" as="fetch" crossorigin="anonymous" fetchpriority="high">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head><body>
+<div id="panel"><strong>CHEW / CITY TEST</strong><div id="status">Three.js 및 도시 모델 불러오는 중…</div><div id="hint">모델이 나타나면 화면을 클릭해 걷기 시작하세요.</div><div style="margin-top:8px"><button id="reset" disabled>시작 위치로 돌아가기 (R)</button> <span id="speedLabel">속도 2.5 (고정)</span></div></div>
+<script type="module" src="./main.js"></script>
+</body></html>
